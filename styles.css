@@ -1,0 +1,103 @@
+/* Bold font */
+@font-face {
+  font-family: "Inter";
+  src: url(assets/fonts/static/Inter-Bold.ttf) format(truetype);
+  font-weight: bold;
+  font-style: normal;
+}
+
+/* Regular font */
+@font-face {
+  font-family: "Inter";
+  src: url(assets/fonts/static/Inter-Regular.ttf) format(truetype);
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Semibold font */
+
+@font-face {
+  font-family: "Inter";
+  src: url(assets/fonts/static/Inter-SemiBold.ttf) format(truetype);
+  font-weight: semibold;
+  font-style: normal;
+}
+
+body {
+  background-color: hsl(0, 0%, 8%);
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+
+#container {
+  display: flex;
+  flex-direction: column;
+  background-color: hsl(0, 0%, 12%);
+  padding: 24px;
+  gap: 16px;
+  border-radius: 8px;
+}
+
+img {
+  border-radius: 50%;
+  width: 80px;
+  height: auto;
+}
+
+#identity,
+#profile-pic {
+  max-width: fit-content;
+  margin-inline: auto;
+}
+
+#identity {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#identity > .name {
+  max-width: fit-content;
+  margin-inline: auto;
+  color: hsl(0, 0%, 100%);
+  font-family: "Inter";
+  font-size: 26px;
+  font-weight: bold;
+}
+
+#identity > .location {
+  max-width: fit-content;
+  margin-inline: auto;
+  color: hsl(75, 94%, 57%);
+  font-family: "Inter";
+  font-size: 16px;
+  font-weight: semibold;
+}
+
+.social {
+  padding: 12px;
+  border-radius: 8px;
+}
+
+#role {
+  font-family: "Inter";
+  font-weight: 400;
+}
+
+p {
+  color: hsl(0, 0%, 100%);
+  max-width: fit-content;
+  margin-inline: auto;
+  margin-block: 0;
+  font-family: "Inter";
+  font-size: 14px;
+}
+
+#github,
+#frontendmentor,
+#linkedIn,
+#twitter,
+#instagram {
+  background-color: hsl(0, 0%, 20%);
+}
