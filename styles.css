@@ -105,3 +105,11 @@ a {
 #instagram {
   background-color: hsl(0, 0%, 20%);
 }
+
+#github:hover,
+#frontendmentor:hover,
+#linkedIn:hover,
+#twitter:hover,
+#instagram:hover {
+  background-color: hsl(0, 0%, 8%);
+}
